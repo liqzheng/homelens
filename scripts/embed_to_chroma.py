@@ -90,8 +90,8 @@ def main():
     df = load_passages(args.limit)
     print(f"loading embedding model {EMBED_MODEL} ...")
 
-    # Use CPU: the Mac GPU backend (MPS) crashes on macOS 14.3 with this PyTorch version
-        # NVIDIA GPU ("cuda") on GCP, otherwise CPU.
+    
+    # NVIDIA GPU ("cuda") on GCP, otherwise CPU.
     # We skip the Mac GPU ("mps") because it crashes on macOS 14.3 with this PyTorch version.
     import torch
     device = "cuda" if torch.cuda.is_available() else "cpu"
