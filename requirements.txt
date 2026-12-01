@@ -3,3 +3,5 @@ pandas
 sentence-transformers
 chromadb
 rank-bm25
+streamlit
+ollama
