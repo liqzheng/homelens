@@ -1,0 +1,122 @@
+"id","question","expected_filters","parsed_filters","filters_correct","n_results","all_results_meet_filters","unique_listings","search_seconds","top_titles","top_urls","llm_seconds","answer","n_citations","citations_valid","grounded_manual"
+1,"quiet private room in Oakland under $150 near BART","{'city': 'Oakland', 'max_price': 150.0, 'room_type': 'Private room'}","{'city': 'Oakland', 'max_price': 150.0, 'room_type': 'Private room'}",True,5,True,True,1.41,"Room B Near BART | Easy SF & Berkeley Access || Room C Near BART | Easy SF & Berkeley Access || Quiet North Oakland Private Room+Bath || Sunny Oakland Room - Private Bathroom || #2-Easy BART Access | Furnished Room w/ Kitchen","https://www.airbnb.com/rooms/1482209227070999854 https://www.airbnb.com/rooms/1509729774691282512 https://www.airbnb.com/rooms/1366464889444534459 https://www.airbnb.com/rooms/16492540 https://www.airbnb.com/rooms/1740035039840362703",12.3,"Based on the listings, I recommend:
+
+[3] Quiet North Oakland Private Room+Bath - This room is located near Temescal, MacArthur BART station, and has a private bathroom, making it a quiet and convenient option. It's also within walking distance to BART and has free off-street parking.",1,True,""
+2,"2 bedroom place in San Francisco for 4 people with parking","{'city': 'San Francisco', 'min_bedrooms': 2.0, 'min_guests': 4.0}","{'city': 'San Francisco', 'min_bedrooms': 2.0, 'min_guests': 4.0}",True,5,True,True,1.42,"Private Renovated 2BR · Pet Friendly with parking || Spacious, Renovated, and Sunny Condo WITH PARKING || SF 2 Bedroom Pokemon House || Private 2BR w/ Parking+Near Golden Gate Park/Ocean || 🌟Cozy place with 2 Master suite 🌟","https://www.airbnb.com/rooms/1591737176381026876 https://www.airbnb.com/rooms/44377815 https://www.airbnb.com/rooms/1566383361568621827 https://www.airbnb.com/rooms/4026354 https://www.airbnb.com/rooms/40312754",14.3,"Based on the listings, I recommend the following:
+
+[1] Private Renovated 2BR · Pet Friendly with parking | Entire home/apt in Outer Mission, San Francisco | 2 bedrooms | sleeps 4 | $220/night
+This renovated 2-bedroom suite has dedicated parking and is pet-friendly, making it a great option for families or travelers with pets.
+
+[3] SF 2 Bedroom Pokemon House | Entire home/apt in Crocker Amazon, San Francisco | 2 bedrooms | sleeps 4 | $296/night
+This modern 2-bedroom home has free street parking and is located in a quiet residential street, making it a convenient option for travelers.
+
+Note: I did not recommend listing [2] because the price is not listed, and I did not recommend listing [4] because the host will be sharing the residential unit at the same time as the guests.",4,True,""
+3,"entire home in San Jose with a backyard, good for a family","{'city': 'San Jose', 'room_type': 'Entire home/apt'}","{'city': 'San Jose', 'room_type': 'Entire home/apt'}",True,5,True,True,0.91,"Serene and Joyfull Family Getaway || Entire Home In San Jose || Modern 3 bedroom house with backyard || Nice 5B2B House in San Jose || Family friendly 5BR house w/backyard +playground","https://www.airbnb.com/rooms/739970261687418008 https://www.airbnb.com/rooms/17575272 https://www.airbnb.com/rooms/1711812655873719751 https://www.airbnb.com/rooms/1634452987309224546 https://www.airbnb.com/rooms/45878699",14.2,"Based on the listings, I recommend:
+
+[1] Serene and Joyfull Family Getaway: This entire home in San Jose has a backyard with a cozy vibe, perfect for a family to relax and enjoy their morning coffee or evening glass of wine. It's also minutes from downtown, Santana Row, and the airport.
+
+[4] Nice 5B2B House in San Jose: This house has a backyard and is suitable for a large family, sleeping up to 10 people. It's a great place for a family to have fun and enjoy the space.
+
+[5] Family friendly 5BR house w/backyard +playground: This house has a private backyard and a playground, making it an ideal choice for a family with kids. It also has a lot of amenities, such as a children's playroom and a crib.",3,True,""
+4,"pet friendly room in Palo Alto with a desk for remote work","{'city': 'Palo Alto'}","{'city': 'Palo Alto'}",True,5,True,True,0.5,"Private home/office bedroom in lovely neighborhood || Adorable Palo Alto Studio w/ Backyard || Cozy Loft Hideaway: Full Bed & Desk Near Tesla || A cozy and comfortable room || 2Bd/1Ba downtown, washer/dryer, pet friendly","https://www.airbnb.com/rooms/7676140 https://www.airbnb.com/rooms/25914423 https://www.airbnb.com/rooms/10827037 https://www.airbnb.com/rooms/1474677299930970283 https://www.airbnb.com/rooms/1247174291008239890",11.3,"Based on the listings, I recommend:
+
+[2] Adorable Palo Alto Studio w/ Backyard: This studio has a dedicated workspace and is pet-friendly, making it a great option for remote work and pets. The studio also has a private backyard and many amenities, including a kitchen and free parking.
+
+[5] 2Bd/1Ba downtown, washer/dryer, pet friendly: This entire home is pet-friendly and has a washer/dryer in unit, making it a great option for remote work and pets. The home is located in downtown Palo Alto, within walking distance to Stanford University and University Ave.",2,True,""
+5,"cheap studio in SF","{'city': 'San Francisco'}","{'city': 'San Francisco'}",True,5,True,True,0.51,"Studio on hottest SF neighborhood! || Lovely SF Studio & Location || Cozy studio in San Francisco || Charming studio in the heart of SF || Modern Studio in SF with Luxury Backyard","https://www.airbnb.com/rooms/17826404 https://www.airbnb.com/rooms/1141986 https://www.airbnb.com/rooms/662411697486571864 https://www.airbnb.com/rooms/51787922 https://www.airbnb.com/rooms/706048491051235453",7.1,"Based on the listings, I recommend:
+
+[1] Studio on hottest SF neighborhood! | Entire home/apt in Western Addition, San Francisco | 0 bedrooms | sleeps 2 | $110/night
+
+This studio is a budget-friendly option in a trendy neighborhood, with a great location and amenities nearby.",1,True,""
+6,"private room in Mountain View under $100","{'city': 'Mountain View', 'max_price': 100.0, 'room_type': 'Private room'}","{'city': 'Mountain View', 'max_price': 100.0, 'room_type': 'Private room'}",True,5,True,True,1.29,"Private room with shared bathroom at Mountain View || Cozy Room with Shared Bathroom in Mountain View || Room with Shared Bathroom in Mountain View || Cozy Room with Shared Bathroom in Mountain View || Cozy Private Room in Mountain View shared bathroom","https://www.airbnb.com/rooms/1536442074004766344 https://www.airbnb.com/rooms/1536438218504792375 https://www.airbnb.com/rooms/1536444939387584540 https://www.airbnb.com/rooms/1536443654021793645 https://www.airbnb.com/rooms/1536424740198527001",10.5,"Based on the listings, I recommend the following options:
+
+* [3] Room with Shared Bathroom in Mountain View: This room is available for $70/night, making it the most affordable option under $100. It's a clean and simple private bedroom with a comfortable bed, desk, and fast Wi-Fi.
+* [5] Cozy Private Room in Mountain View shared bathroom: This room is available for $75/night, which is also under $100. It's a bright and comfortable private bedroom with a comfortable bed, desk, and fast Wi-Fi.
+
+Note: Listings [1], [2], and [4] are all priced at $80/night, which is above the $100 limit.",5,True,""
+7,"entire apartment in Oakland for 6 guests","{'city': 'Oakland', 'room_type': 'Entire home/apt', 'min_guests': 6.0}","{'city': 'Oakland', 'min_guests': 6.0, 'room_type': 'Entire home/apt'}",True,5,True,True,0.85,"Urban Uptown, 1-6 guests; one parking || House close to SF, Berkeley, Downtown Oakland || Whole House || The Town Retreat, a loft style unit in Oakland || Lovely 10 beds, $39 per person entire place booked","https://www.airbnb.com/rooms/5078831 https://www.airbnb.com/rooms/52573990 https://www.airbnb.com/rooms/15742221 https://www.airbnb.com/rooms/1565680208637977514 https://www.airbnb.com/rooms/40569230",7.2,"Based on the listings, I recommend:
+
+[1] Urban Uptown, 1-6 guests; one parking | Entire home/apt in Oakland Ave-Harrison St, Oakland | 3 bedrooms | sleeps 6 | $206/night
+
+This listing is specifically designed for 6 guests and is located in Oakland.",1,True,""
+8,"3 bedroom house in Sunnyvale below $400","{'city': 'Sunnyvale', 'max_price': 400.0, 'min_bedrooms': 3.0}","{'city': 'Sunnyvale', 'max_price': 400.0, 'min_bedrooms': 3.0}",True,5,True,True,1.31,"Charming Ranch House || Cozy 3B2B SFH near Levis/GreatAmerica/ConventionCt || Blueground | Sunnyvale, gym, pool & parking || Modern Home in the Heart of Silicon Valley with AC || Sunnyvale Oasis: Brand New 3BR/2.5BA Near Tech Hub","https://www.airbnb.com/rooms/3395770 https://www.airbnb.com/rooms/41855139 https://www.airbnb.com/rooms/51953189 https://www.airbnb.com/rooms/1705427662725162662 https://www.airbnb.com/rooms/1156083291592842302",10.7,"Based on the listings, I recommend:
+
+[1] Charming Ranch House | Entire home/apt in Sunnyvale | 3 bedrooms | sleeps 3 | $131/night
+This charming ranch house is a private and cozy option with three bedrooms, including a master suite with Art Deco furniture.
+
+[4] Modern Home in the Heart of Silicon Valley with AC | Entire home/apt in Sunnyvale | 3 bedrooms | sleeps 5 | $227/night
+This modern home is a fully furnished option with three bedrooms, a stocked kitchen, and private parking, all within minutes of Levi's Stadium and major tech campuses.",2,True,""
+9,"place near the beach in Half Moon Bay","{'city': 'Half Moon Bay'}","{'city': 'Half Moon Bay'}",True,5,True,True,0.33,"Cozy Downtown Half Moon Bay Home near Poplar Beach || NEW- Spacious Half Moon Bay Coastal Gem || Coastside Getaway || 4300 sq ft Bay Escape – Near Beach, Golf & Trails || 5 min walk to Beach, Sleeps 11, perfect for family","https://www.airbnb.com/rooms/888439037706246308 https://www.airbnb.com/rooms/636996456907503240 https://www.airbnb.com/rooms/954981153989870985 https://www.airbnb.com/rooms/1231176759925320168 https://www.airbnb.com/rooms/22049428",11.9,"Based on the listings, I recommend:
+
+[2] NEW- Spacious Half Moon Bay Coastal Gem: This home is just one quarter mile from Half Moon Bay State Beach, making it an ideal choice for those looking to be near the beach. [2]
+
+[3] Coastside Getaway: This home is also located just steps away from the beach and the Coastal Trail, making it another great option for beach lovers. [3]
+
+[5] 5 min walk to Beach, Sleeps 11, perfect for family: As the name suggests, this home is just a 5-minute walk to the beach, making it a great choice for those who want to be close to the ocean. [5]",6,True,""
+10,"room with free parking near Caltrain under $120","{'max_price': 120.0}","{'max_price': 120.0}",True,5,True,True,1.07,"Bright Room Private Bath Parking near SFO CalTrain || Clean Room w/Bath Free Parking Near Caltrain BART || Shared Bathroom, private room w/full size bed. || Cozy room near Downtown San Jose || Private room and bathroom with backyard access","https://www.airbnb.com/rooms/23233170 https://www.airbnb.com/rooms/23465447 https://www.airbnb.com/rooms/44899992 https://www.airbnb.com/rooms/10929882 https://www.airbnb.com/rooms/716179333584857987",11.9,"Based on the listings, I recommend:
+
+[1] Bright Room Private Bath Parking near SFO CalTrain | Private room in Burlingame | 1 bedrooms | sleeps 1 | $65/night
+This room has free parking and is near Caltrain, and it's under $120.
+
+[2] Clean Room w/Bath Free Parking Near Caltrain BART | Private room in Burlingame | 1 bedrooms | sleeps 1 | $60/night
+This room also has free parking and is near Caltrain, and it's under $120.
+
+Both of these options meet your criteria.",2,True,""
+11,"shared room in San Francisco","{'city': 'San Francisco', 'room_type': 'Shared room'}","{'city': 'San Francisco', 'room_type': 'Shared room'}",True,5,True,True,0.47,"Bposhtels San Francisco - Mixed 4 Beds Shared || Bposhtels San Francisco - Female 4 Beds Shared || Bed in 2-Person Room (Olive Startup House) || Bed in 2-Person Room (Olive Startup House) || Bed in 2-Person Room (Olive Startup House)","https://www.airbnb.com/rooms/1608281088233189525 https://www.airbnb.com/rooms/1651569458190222943 https://www.airbnb.com/rooms/1765956493572449487 https://www.airbnb.com/rooms/1765948452491341929 https://www.airbnb.com/rooms/1765941599270586529",12.4,"Based on the listings, I recommend:
+
+[1] Bposhtels San Francisco - Mixed 4 Beds Shared: This hostel offers a shared room in Downtown/Civic Center, San Francisco, with prices per person. It's located in the heart of the city with spectacular common areas and shared rooms.
+
+[2] Bposhtels San Francisco - Female 4 Beds Shared: Similar to listing [1], this hostel offers a shared room in Downtown/Civic Center, San Francisco, with prices per person, but the price is not listed.
+
+Note: Listings [3], [4], and [5] are not shared rooms, but rather a bed in a 2-person shared room.",6,True,""
+12,"quiet place to work remotely with fast wifi","{}","{}",True,5,True,True,0.34,"Fast WiFi | Work Desk | Quiet SJ Room || S31 Private Room / Desk & Fast WiFi Near Tech Hubs || Tech-Ready Room | 576Mbps WiFi & Ergonomic Desk || #107-Affordable Room Near Silicon Valley WiFi || Fast WiFi- Pet Friendly Studio on Quiet Culdesac","https://www.airbnb.com/rooms/1540196983158591966 https://www.airbnb.com/rooms/1390244993312453821 https://www.airbnb.com/rooms/1679779502175341076 https://www.airbnb.com/rooms/1632827731117755601 https://www.airbnb.com/rooms/562613405537458011",12.1,"Based on your requirements, I recommend the following listings:
+
+[1] Fast WiFi | Work Desk | Quiet SJ Room | Private room in San Jose | 1 bedrooms | sleeps 1 | $81/night
+This listing offers blazing fast 576 Mbps WiFi and a dedicated ergonomic workspace, making it perfect for remote work.
+
+[3] Tech-Ready Room | 576Mbps WiFi & Ergonomic Desk | Private room in San Jose | 1 bedrooms | sleeps 2 | $67/night
+This listing features a dedicated pro-workspace with an ergonomic chair and ultra-fast 576 Mbps WiFi, ideal for remote work and Zoom calls.
+
+Both of these listings offer quiet spaces for remote work with fast WiFi.",2,True,""
+13,"Redwood City entire home sleeps 5","{'city': 'Redwood City', 'room_type': 'Entire home/apt', 'min_guests': 5.0}","{'city': 'Redwood City', 'min_guests': 5.0, 'room_type': 'Entire home/apt'}",True,5,True,True,0.9,"Charming 25m from SF Home for 5 || Charming Home w/ orange backyard in Redwood City || Sleek new Townhouse: Sleeps 11 Workspace & Patio || * 2BR REMODEL w/ Vaulted Ceilings * || 2BR Redwood City Home | Fully Furnished E#42525","https://www.airbnb.com/rooms/1354093519320192221 https://www.airbnb.com/rooms/1605963661509329160 https://www.airbnb.com/rooms/1225501546377831950 https://www.airbnb.com/rooms/12743195 https://www.airbnb.com/rooms/1572837968452398674",10.4,"Based on the listings, I recommend:
+
+[1] Charming 25m from SF Home for 5 | Entire home/apt in Redwood City | 3 bedrooms | sleeps 5 | $800/night
+This home is located in a central area and can accommodate 5 people.
+
+[4] * 2BR REMODEL w/ Vaulted Ceilings * | Entire home/apt in Redwood City | 2 bedrooms | sleeps 5 | $595/night
+This remodeled home can also accommodate 5 people, although it has only 2 bedrooms.",2,True,""
+14,"private room with a private bathroom in Berkeley","{'room_type': 'Private room'}","{'room_type': 'Private room'}",True,5,True,True,0.82,"Nice Rm (A)-Walk to Restaurants Bart || Nice Rm (B)-Walk to Restaurants Bart || Serene Private Bedroom In Berkeley/Claremont Hills || Nice Rm (C)-Walk to Restaurants Bart || 2 room Suite, Private Bath in Lovely Berkeley Home","https://www.airbnb.com/rooms/1040247867372983262 https://www.airbnb.com/rooms/1040249002131396191 https://www.airbnb.com/rooms/53242302 https://www.airbnb.com/rooms/1040249378900668879 https://www.airbnb.com/rooms/690025847764274287",5.6,"Unfortunately, none of the listings have a private room with a private bathroom in Berkeley.",0,True,""
+15,"listing with a hot tub in Santa Clara","{'city': 'Santa Clara'}","{'city': 'Santa Clara'}",True,5,True,True,0.33,"Stunning Retreat Pool/Hot Tub SF Bay || Luxury Santa Clara/Sunnyvale Apartment || Posh + Upscale Silicon Valley Executive Apartment || Modern Private Guest Suite with XL Soaking Tub || 1 Bed with amenities! 366012","https://www.airbnb.com/rooms/1396074361504383065 https://www.airbnb.com/rooms/755271342069253961 https://www.airbnb.com/rooms/25313084 https://www.airbnb.com/rooms/732951757924393539 https://www.airbnb.com/rooms/1497939078470919578",7.5,"Based on the listings, I recommend [1] Stunning Retreat Pool/Hot Tub SF Bay, which has a hot tub in Santa Clara. It's a spacious two-story vacation home that sleeps 8 and is located in a tranquil neighborhood near major freeways and tech companies.",1,True,""
+16,"family friendly 2br in Daly City","{'city': 'Daly City', 'min_bedrooms': 2.0}","{'city': 'Daly City', 'min_bedrooms': 2.0}",True,5,True,True,0.78,"Modern 2BR House Daly City, 15 mins from SFO || Clean, quiet 2BR home min to SF! || 2BR Coastal Retreat • Quiet, Safe Area • Parking || 2BR Suite with Double Bunks & Dual Baths | SF/SFO || Stylish 2BR 1Bath Home Close to BART","https://www.airbnb.com/rooms/52778712 https://www.airbnb.com/rooms/1219948170987117241 https://www.airbnb.com/rooms/48058222 https://www.airbnb.com/rooms/1646525890138861300 https://www.airbnb.com/rooms/1188764881284766100",13.0,"Based on the listings, I recommend:
+
+[1] Modern 2BR House Daly City, 15 mins from SFO | Entire home/apt in Daly City | 2 bedrooms | sleeps 4 | price not listed
+This house is described as ""family friendly"" and has 2BR/2BA, making it a great option for families. [1]
+
+[3] 2BR Coastal Retreat • Quiet, Safe Area • Parking | Entire home/apt in Daly City | 2 bedrooms | sleeps 6 | $354/night
+This home is also described as being in a ""family friendly and safe neighborhood"" and has a private fenced backyard, making it suitable for families. [3]",4,True,""
+17,"room near Stanford University under $200","{'max_price': 200.0}","{'max_price': 200.0}",True,5,True,True,0.88,"Affordable B: Prime Location, Near Stanford || Bright&Cozy Room Near Stanford and Downtown PA || Queen size bed with private bathroom near Stanford || Palo Alto-1 bedroom Near Stanford University || Cozy furnished room","https://www.airbnb.com/rooms/1282761914999129335 https://www.airbnb.com/rooms/1533405341776568245 https://www.airbnb.com/rooms/50848438 https://www.airbnb.com/rooms/53778138 https://www.airbnb.com/rooms/1469059181131407164",9.3,"Based on the listings, I recommend:
+
+[1] Affordable B: Prime Location, Near Stanford | Private room in Palo Alto | 1 bedrooms | sleeps 2 | $96/night
+This room is located near Stanford University and is within the budget of $200.
+
+[3] Queen size bed with private bathroom near Stanford | Private room in Unincorporated Areas | 1 bedrooms | sleeps 1 | $79/night
+This room is also near Stanford University and is under $200.",2,True,""
+18,"entire home in Cupertino for 4 people under $300","{'city': 'Cupertino', 'room_type': 'Entire home/apt', 'min_guests': 4.0, 'max_price': 300.0}","{'city': 'Cupertino', 'max_price': 300.0, 'min_guests': 4.0, 'room_type': 'Entire home/apt'}",True,5,True,True,0.92,"New Luxurious Home @ Center of Silicon Valley || Studio+yard, Kitchen, Laundry, Pet friendly || Home 2|2BR Apt | Walk to Apple | Free Parking || Luxurious Private Quiet Home NearMain St Cupertino || Blueground | Cupertino, gym, pool, nr tech hq","https://www.airbnb.com/rooms/50092890 https://www.airbnb.com/rooms/6276519 https://www.airbnb.com/rooms/1400055485171260358 https://www.airbnb.com/rooms/106365 https://www.airbnb.com/rooms/1223916789523483243",11.2,"Based on the listings, I recommend:
+
+[1] New Luxurious Home @ Center of Silicon Valley | Entire home/apt in Cupertino | 2 bedrooms | sleeps 5 | $194/night
+This home is available for 4 people and is under $300 per night.
+
+[4] Luxurious Private Quiet Home NearMain St Cupertino | Entire home/apt in Cupertino | 1 bedrooms | sleeps 4 | $189/night
+This home is available for 4 people and is under $300 per night.
+
+Note: Both listings meet the criteria, but [1] has more bedrooms and amenities.",3,True,""
+19,"private room in Burlingame near SFO airport","{'city': 'Burlingame', 'room_type': 'Private room'}","{'city': 'Burlingame', 'room_type': 'Private room'}",True,5,True,True,0.5,"三藩市機場附近的獨立房間 。Private room near SFO Airport. || Roomy luxury suite near SFO, downtown || Simple & Convenient Stay Near Airport || *Modern+Patio*Luxurious || Master room +Private Entrance+ Laundry","https://www.airbnb.com/rooms/1650175241956066297 https://www.airbnb.com/rooms/28694146 https://www.airbnb.com/rooms/52777684 https://www.airbnb.com/rooms/40973430 https://www.airbnb.com/rooms/1295154770962307965",14.1,"Based on the listings, I recommend:
+
+[1] 三藩市機場附近的獨立房間 。Private room near SFO Airport. | Private room in Burlingame | 1 bedrooms | sleeps 1 | $117/night
+This room is located near SFO airport and Burlingame downtown, with plenty of restaurants and shops nearby.
+
+[3] Simple & Convenient Stay Near Airport | Private room in Burlingame | 1 bedrooms | sleeps 3 | $98/night
+This room is also near SFO airport, with a 7-minute drive and a safe neighborhood with restaurants and shops nearby.
+
+Note: Listings [2] and [4] are also near SFO airport, but the prices are not listed. Listing [5] is also near SFO airport, but it's a master room with a private entrance and laundry, which may not be what you're looking for.",5,True,""
+20,"hotel room in downtown San Jose","{'city': 'San Jose', 'room_type': 'Hotel room'}","{'city': 'San Jose', 'room_type': 'Hotel room'}",True,5,True,True,0.51,"La Quinta San Jose | King Room | Downtown || 2 Queen | LaQuinta San Jose | Family Friendly || LaQuinta San Jose | 2 Queen | SAP Center 2 miles || King Room | La Quinta San Jose | Free Breakfast || Well-Furnished Guest Room! Pets Allowed!","https://www.airbnb.com/rooms/1521073022388902393 https://www.airbnb.com/rooms/1521073028836377812 https://www.airbnb.com/rooms/1521073018383948704 https://www.airbnb.com/rooms/1521073018018215804 https://www.airbnb.com/rooms/1688436857626363213",6.3,"Based on the listings, I recommend [1] La Quinta San Jose | King Room | Downtown | Hotel room in San Jose. It's located in downtown San Jose and offers a comfortable king room with modern amenities. [1]",2,True,""
