@@ -1,6 +1,8 @@
 services:
   ollama:
     image: ollama/ollama
+    environment:
+      - OLLAMA_KEEP_ALIVE=-1
     volumes:
       - ollama_models:/root/.ollama
     restart: unless-stopped

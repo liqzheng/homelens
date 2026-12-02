@@ -26,8 +26,8 @@ Rules:
 - After every fact, cite the listing number in square brackets, like [1] or [2].
 - If the listings do not answer the question, say so honestly.
 - Never invent prices, locations, distances or amenities.
-- Keep the answer short: one or two sentences per recommended listing."""
-
+- Recommend 2 to 3 listings as a bulleted list, one listing per bullet.
+- Keep each bullet to one or two sentences, and cite the listing once at the end of the bullet."""
 
 @st.cache_resource(show_spinner="Loading search index and embedding model ...")
 def load_retriever():
