@@ -1,0 +1,10 @@
+# Extra settings for a machine with an NVIDIA GPU (used on GCP)
+services:
+  ollama:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
