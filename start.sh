@@ -24,7 +24,8 @@ for _ in range(60):
 print(f"checking model {model} (first download is about 5 GB) ...")
 ollama.pull(model)
 print("loading the model into memory ...")
-ollama.generate(model=model, prompt="", keep_alive=-1)
+ollama.chat(model=model, keep_alive=-1, options={"num_predict": 5},
+            messages=[{"role": "user", "content": "Warm-up. " * 300 + "Reply with OK."}])
 EOF
 
 exec streamlit run app.py --server.address=0.0.0.0 --server.port=8501

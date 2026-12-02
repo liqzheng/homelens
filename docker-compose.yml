@@ -5,6 +5,7 @@ services:
       - OLLAMA_KEEP_ALIVE=-1
     volumes:
       - ollama_models:/root/.ollama
+      - ollama_cuda_cache:/root/.nv
     restart: unless-stopped
 
   app:
@@ -25,3 +26,4 @@ services:
 volumes:
   ollama_models:
   hf_cache:
+  ollama_cuda_cache:
