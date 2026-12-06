@@ -45,9 +45,11 @@ def parse_query(question, cities):
                 filters["city"] = city
 
     # Max price: "under $150", "below 200", "less than $99", "max $120"
-    m = re.search(r"(?:under|below|less than|max|maximum|up to|<)\s*\$?\s*(\d+)", q)
+    m = re.search(r"(?:under|below|less than|max|maximum|up to|<)\s*\$?\s*(\d[\d,]*)", q)
+    
     if m:
-        filters["max_price"] = float(m.group(1))
+        filters["max_price"] = float(m.group(1).replace(",", ""))
+        
 
     # Bedrooms: "2 bedroom", "3 bedrooms", "2br", "2 bed"
     m = re.search(r"(\d+)\s*-?\s*(?:bedrooms?|br|beds?)\b", q)
@@ -77,7 +79,7 @@ def build_where(filters):
         conditions.append({"room_type": filters["room_type"]})
     if "max_price" in filters:
         conditions.append({"price": {"$lte": filters["max_price"]}})
-        conditions.append({"price": {"$gte": 0}})  # missing prices are stored as -1
+        conditions.append({"price": {"$gt": 0}})  # skip missing (-1) and $0 prices
     if "min_bedrooms" in filters:
         conditions.append({"bedrooms": {"$gte": filters["min_bedrooms"]}})
     if "min_guests" in filters:
@@ -97,8 +99,9 @@ def filter_frame(df, filters):
         mask &= df["city"] == filters["city"]
     if "room_type" in filters:
         mask &= df["room_type"] == filters["room_type"]
+        
     if "max_price" in filters:
-        mask &= df["price"].between(0, filters["max_price"])
+        mask &= (df["price"] > 0) & (df["price"] <= filters["max_price"])
     if "min_bedrooms" in filters:
         mask &= df["bedrooms"] >= filters["min_bedrooms"]
     if "min_guests" in filters:
